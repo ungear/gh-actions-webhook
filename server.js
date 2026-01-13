@@ -13,6 +13,13 @@ const server = http.createServer((req, res) => {
   const endpoint = url.pathname;
   const method = req.method.toUpperCase();
 
+  // Healthcheck endpoint - always returns 200
+  if (endpoint === '/health' && method === 'GET') {
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    res.end(JSON.stringify({ status: 'ok' }));
+    return;
+  }
+
   // Find matching endpoint in config
   const endpointConfig = config.endpoints[endpoint];
 
