@@ -1,0 +1,12 @@
+{
+  "name": "gh-actions-webhook",
+  "version": "1.0.0",
+  "description": "Simple webhook server that executes shell scripts",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["webhook", "server"],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,16 @@
+{
+  "port": 3000,
+  "security_header_name": "X-Webhook-Secret",
+  "endpoints": {
+    "/webhook/deploy": {
+      "script": "./scripts/deploy.sh",
+      "method": "POST",
+      "security_header_value": "pizza"
+    },
+    "/webhook/build": {
+      "script": "./scripts/build.bat",
+      "method": "POST",
+      "security_header_value": "pizza"
+    }
+  }
+}
